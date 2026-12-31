@@ -33,6 +33,7 @@ My favorite command-line commands
  * [IsValidHtml](ClIsValidHtml.md): checks if a webpage is valid using surfraw and W3C validation service
  * [Login to the Alfa College (Groningen, The Netherlands) wireless network](ClLoginAlfaCollege.md)
  * [ReadWebpage](ClReadWebpage.md): reads a webpage and saves it as a text file
+ * [Set the clock format: show the date, time, day of the week and week number](set_clock.md)
  * [Set the time, let the clock display the day of the week and the seconds](set_time.md)
  * [Set the number of workspaces](ClSetNumberOfWorkspaces.md)
  * [Show the week number in the Ubuntu calendar](show_week.md)
